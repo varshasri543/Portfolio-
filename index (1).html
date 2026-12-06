@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Varsha Koyyala | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F7FB; --panel:#1F3A5F; --panel-text:#F2F6FB; --panel-muted:#B9CBE0;
+  --text:#18202B; --muted:#4F5B6B; --line:#D8DEE8; --accent:#2E86AB; --chip:#E6EEF7; --chip-text:#1F3A5F; --hi:#F2C14E;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1621; --panel:#16263D; --panel-text:#EAF1F9; --panel-muted:#9FB6CF;
+    --text:#E6ECF4; --muted:#A3B0C0; --line:#263447; --accent:#5DB7D9; --chip:#1B2B42; --chip-text:#CFE3F5; --hi:#F2C14E;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1621; --panel:#16263D; --panel-text:#EAF1F9; --panel-muted:#9FB6CF;
+  --text:#E6ECF4; --muted:#A3B0C0; --line:#263447; --accent:#5DB7D9; --chip:#1B2B42; --chip-text:#CFE3F5; --hi:#F2C14E;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px;border-radius:4px}
+.wrap{display:grid;grid-template-columns:minmax(300px,380px) 1fr;min-height:100vh;max-width:1180px;margin:0 auto}
+aside{background:var(--panel);color:var(--panel-text);padding:56px 36px;position:sticky;top:0;height:100vh;align-self:start;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-family:"Bricolage Grotesque",Georgia,serif;font-weight:800;font-size:clamp(2.4rem,4.4vw,3.3rem);line-height:1.02;margin:0 0 16px;letter-spacing:-.02em}
+.role{font-size:1.08rem;color:var(--panel-muted);margin:0 0 6px;max-width:26ch}
+.where{font-size:.95rem;color:var(--panel-muted);margin:0}
+.links{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:10px}
+.links a{display:block;padding:11px 16px;border:1.5px solid rgba(255,255,255,.28);border-radius:10px;text-decoration:none;font-weight:500;transition:background .15s,border-color .15s}
+.links a:hover{background:rgba(255,255,255,.1);border-color:var(--hi)}
+.links a.primary{background:var(--hi);border-color:var(--hi);color:#1B2330;font-weight:700}
+.links a.primary:hover{background:#F7D27C}
+nav ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.95rem}
+nav a{color:var(--panel-muted);text-decoration:none}
+nav a:hover{color:var(--panel-text);text-decoration:underline;text-underline-offset:4px}
+main{padding:64px clamp(24px,5vw,64px) 80px;max-width:820px}
+section{padding:0 0 48px;margin:0 0 48px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0;margin-bottom:0}
+h2{font-family:"Bricolage Grotesque",Georgia,serif;font-size:1.75rem;line-height:1.15;margin:0 0 18px;letter-spacing:-.01em}
+h3{font-size:1.1rem;margin:0 0 4px}
+p{margin:0 0 12px;max-width:68ch}
+.muted{color:var(--muted)}
+.skills{display:grid;gap:16px}
+.skills dt{font-weight:700;margin-bottom:6px}
+.skills dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--chip);color:var(--chip-text);padding:4px 14px;border-radius:999px;font-size:.93rem;font-weight:500}
+.project{padding:22px 24px;border-left:4px solid var(--accent);background:var(--chip);border-radius:0 12px 12px 0;margin-bottom:18px}
+.project ul{margin:10px 0 0;padding-left:20px}
+.project li{margin-bottom:6px}
+.tag{font-size:.92rem;color:var(--muted);margin:0}
+.edu{display:grid;gap:18px}
+.edu div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.edu p{margin:0}
+.edu .when{text-align:right;color:var(--muted)}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin-bottom:8px}
+@media (max-width:820px){
+  .wrap{display:block}
+  aside{position:static;height:auto;padding:40px 24px 32px;gap:28px}
+  nav{margin-top:28px}
+  main{padding:40px 22px 64px}
+  .edu .when{text-align:left}
+}
+@media print{aside{position:static;height:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <div>
+      <h1>Varsha Koyyala</h1>
+      <p class="role">Information Technology student building Python and full-stack web projects.</p>
+      <p class="where">Andhra Pradesh, India</p>
+      <ul class="links">
+        <li><a class="primary" href="mailto:sriv65272@gmail.com">Email me</a></li>
+        <li><a href="https://www.linkedin.com/in/varsha-sri-koyyala-09ab7929b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/varshasri543" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p>I’m a final-year B.Tech Information Technology student at Sasi Institute of Technology and Engineering. I enjoy building web applications with Python, working with databases, and exploring how retrieval-augmented generation (RAG) can answer real questions from real documents.</p>
+      <p>I’m looking for a software developer or Python developer internship or entry-level role where I can apply these skills and keep learning in a professional IT environment.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Programming languages</dt><dd><span class="chip">Python</span><span class="chip">C</span><span class="chip">SQL</span><span class="chip">JavaScript</span></dd></div>
+        <div><dt>Web technologies</dt><dd><span class="chip">HTML</span><span class="chip">CSS</span></dd></div>
+        <div><dt>Databases and tools</dt><dd><span class="chip">MySQL</span><span class="chip">JDBC</span><span class="chip">Git</span><span class="chip">GitHub</span></dd></div>
+        <div><dt>AI, data and cloud</dt><dd><span class="chip">Retrieval-Augmented Generation</span><span class="chip">Data analytics with Python</span><span class="chip">AWS Cloud Foundations</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project">
+        <h3>Hospital FAQ Assistant</h3>
+        <p class="tag">RAG-based chatbot · Academic project</p>
+        <ul>
+          <li>Built a chatbot using retrieval-augmented generation to help users find answers to common hospital-related questions.</li>
+          <li>Used hospital information documents as the knowledge source, retrieving relevant context to generate focused responses.</li>
+        </ul>
+      </article>
+      <article class="project">
+        <h3>LUDO Game Application</h3>
+        <p class="tag">HTML, CSS, JavaScript · 2nd-year project</p>
+        <ul>
+          <li>Developed a multiplayer Ludo game interface, including board design and player interactions.</li>
+          <li>Implemented game movement rules, user input handling and game-state transitions.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><p><strong>B.Tech, Information Technology</strong><br><span class="muted">Sasi Institute of Technology and Engineering, Tadepalligudem</span></p><p class="when">2023 – 2027 (expected)<br>CGPA: 7.9</p></div>
+        <div><p><strong>Intermediate (MPC)</strong><br><span class="muted">SKSD Women’s College, Tanuku</span></p><p class="when">2021 – 2023<br>90%</p></div>
+        <div><p><strong>Secondary School Certificate</strong><br><span class="muted">Zilla Parishad High School, Suryarao Palem</span></p><p class="when">2020 – 2021<br>CGPA: 9.5</p></div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications and achievements</h2>
+      <ul class="plain">
+        <li>Full Stack Developer Internship Certificate, Spypro Security Solutions Pvt. Ltd., Vijayawada (Jun–Jul 2025, 45 days)</li>
+        <li>Database Solutions Expert, Wipro TalentNext (Jul–Oct 2026)</li>
+        <li>AWS Academy Graduate, Cloud Foundations, AWS Academy (Apr 2026)</li>
+        <li>Introduction to Java Database Connectivity (JDBC), LearnQuest</li>
+        <li>Data Analytics Using Python, NPTEL</li>
+        <li>Data Structures and Algorithms in Python (Beginner), CodeChef</li>
+        <li>Participated in Bharatiya Antariksh Hackathon 2025 (ISRO)</li>
+        <li>Participated in Anveshana 2026 Hackathon, Smart Energy category</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to talk about an internship or a project? Send me an email and I’ll reply as soon as I can.</p>
+      <p><a href="mailto:sriv65272@gmail.com"><strong>sriv65272@gmail.com</strong></a></p>
+    </section>
+  </main>
+</div>
+</body>
+</html>
